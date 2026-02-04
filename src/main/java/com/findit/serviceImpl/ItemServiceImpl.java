@@ -64,7 +64,5 @@ public class ItemServiceImpl implements ItemService{
 		
 	}
 	
-	public 	String updateItem(CreateItemRequest createItemRequest) {
-		return "Item is created";
-	}
+
 }

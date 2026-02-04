@@ -10,6 +10,6 @@ public interface ItemService {
 	ItemDTO createItem(CreateItemRequest createItemRequest);
 	ItemDTO getItemByID(Long itemId);
 	List<ItemDTO> getAllItems();
-	String updateItem(CreateItemRequest createItemRequest);
+
 
 }
