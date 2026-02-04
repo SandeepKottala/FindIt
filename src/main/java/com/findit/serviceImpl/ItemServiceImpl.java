@@ -63,4 +63,8 @@ public class ItemServiceImpl implements ItemService{
 		return ItemMapper.toItemDTOList(allItems);
 		
 	}
+	
+	public 	String updateItem(CreateItemRequest createItemRequest) {
+		return "Item is created";
+	}
 }
