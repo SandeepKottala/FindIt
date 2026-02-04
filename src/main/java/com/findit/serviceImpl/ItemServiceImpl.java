@@ -34,7 +34,7 @@ public class ItemServiceImpl implements ItemService{
 		User user = userRepository.findById(createItemRequest.getReportedBy())
 				.orElseThrow(() -> new RuntimeException("User not found"));
 		
-		
+	
 		Item item = new Item();
 		item.setItemName(createItemRequest.getItemName());
 		item.setDescription(createItemRequest.getDescription());
