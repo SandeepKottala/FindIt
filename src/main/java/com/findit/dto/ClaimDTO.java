@@ -5,14 +5,11 @@ import java.time.LocalDateTime;
 import com.findit.entity.Item;
 import com.findit.entity.User;
 
-import jakarta.persistence.JoinColumn;
-import jakarta.persistence.ManyToOne;
-
 public class ClaimDTO {
 	
 	private Long claimId;
-	private Item item;
-	private User claimer;
+	private ItemDTO item;
+	private UserDTO claimer;
 	private String status;
 	private LocalDateTime claimedAt;
 	
@@ -23,16 +20,16 @@ public class ClaimDTO {
 	public void setClaimId(Long claimId) {
 		this.claimId = claimId;
 	}
-	public Item getItem() {
+	public ItemDTO getItem() {
 		return item;
 	}
-	public void setItem(Item item) {
+	public void setItem(ItemDTO item) {
 		this.item = item;
 	}
-	public User getClaimer() {
+	public UserDTO getClaimer() {
 		return claimer;
 	}
-	public void setClaimer(User claimer) {
+	public void setClaimer(UserDTO claimer) {
 		this.claimer = claimer;
 	}
 	public String getStatus() {

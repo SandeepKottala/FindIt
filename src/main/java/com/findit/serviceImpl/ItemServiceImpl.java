@@ -4,11 +4,11 @@ import java.util.List;
 
 import org.springframework.stereotype.Service;
 
-import com.findit.dto.CreateItemRequest;
 import com.findit.dto.ItemDTO;
 import com.findit.entity.Item;
 import com.findit.entity.User;
 import com.findit.mapper.ItemMapper;
+import com.findit.pojo.CreateItemRequest;
 import com.findit.repository.ItemRepository;
 import com.findit.repository.UserRepository;
 import com.findit.service.ItemService;

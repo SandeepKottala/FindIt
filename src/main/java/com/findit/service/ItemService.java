@@ -2,8 +2,8 @@ package com.findit.service;
 
 import java.util.List;
 
-import com.findit.dto.CreateItemRequest;
 import com.findit.dto.ItemDTO;
+import com.findit.pojo.CreateItemRequest;
 
 public interface ItemService {
 	

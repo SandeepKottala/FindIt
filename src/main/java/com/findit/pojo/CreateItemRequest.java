@@ -1,4 +1,4 @@
-package com.findit.dto;
+package com.findit.pojo;
 
 public class CreateItemRequest {
 	
