@@ -63,9 +63,4 @@ public class ItemServiceImpl implements ItemService{
 		return ItemMapper.toItemDTOList(allItems);
 		
 	}
-
-
-
-
-
 }
